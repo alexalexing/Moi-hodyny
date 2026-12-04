@@ -762,6 +762,9 @@ $('voiceF').addEventListener('submit',e=>{
  }finally{parsing=false}
 });
 
+try{const h=location.hash;if(h.startsWith('#imp=')){const b=h.slice(5).replace(/-/g,'+').replace(/_/g,'/');const v=JSON.parse(decodeURIComponent(escape(atob(b))));
+ const ids=new Set(st.trips.map(t=>t.id));let n=0;for(const t of (v.trips||[])){if(t&&t.id&&t.start&&t.end&&!ids.has(t.id)){st.trips.push({...t,ex:false});n++}}
+ migrate(st);saveLocal();history.replaceState(null,'',location.pathname);setTimeout(()=>toast(n?`Додано поїздок: ${n}`:'Ця поїздка вже є в програмі',null),2100)}}catch(e){}
 render();storeLine();
 
 // ---- install & offline ----
