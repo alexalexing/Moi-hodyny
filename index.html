@@ -1,28 +1,750 @@
-<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Мої години</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e5c33"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мої години</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e5c33">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22lb%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231fd164%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2304612b%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22la%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffffff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e3ff3d%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22lm%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ffe14d%22%20stop-opacity%3D%22.75%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffb000%22%20stop-opacity%3D%220%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22lw%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23e9eef8%22/%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23fff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c9d3e6%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23lb%29%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2229%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%23003d18%22%20stroke-opacity%3D%22.28%22%20stroke-width%3D%223.6%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2229%22%20r%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22url%28%23la%29%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%22100%20139%22%20transform%3D%22rotate%28-90%2032%2029%29%22/%3E%3Cpath%20d%3D%22M27.2%2041%209%2064h20.5L29.6%2041zM36.8%2041%2055%2064H34.5L34.4%2041z%22%20fill%3D%22url%28%23lm%29%22/%3E%3Cpath%20d%3D%22M22%2064l7-19.5M42%2064l-7-19.5%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.45%22%20stroke-width%3D%221.2%22/%3E%3Cpath%20d%3D%22M23.5%2044%2024.6%2022.5Q32%2015.5%2039.4%2022.5L40.5%2044z%22%20fill%3D%22url%28%23lw%29%22/%3E%3Cpath%20d%3D%22M25.4%2026Q32%2019.8%2038.6%2026l.4%207.2H25z%22%20fill%3D%22%23053a1c%22/%3E%3Cpath%20d%3D%22M27%2024.6Q32%2020.8%2035%2022.6%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.5%22%20stroke-width%3D%221%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M23.6%2041.2h16.8v2.8H23.6z%22%20fill%3D%22url%28%23la%29%22/%3E%3Ccircle%20cx%3D%2227.6%22%20cy%3D%2237.6%22%20r%3D%222%22%20fill%3D%22%23fff6c2%22/%3E%3Ccircle%20cx%3D%2236.4%22%20cy%3D%2237.6%22%20r%3D%222%22%20fill%3D%22%23fff6c2%22/%3E%3Ccircle%20cx%3D%2227.6%22%20cy%3D%2237.6%22%20r%3D%223.6%22%20fill%3D%22%23ffe14d%22%20opacity%3D%22.25%22/%3E%3Ccircle%20cx%3D%2236.4%22%20cy%3D%2237.6%22%20r%3D%223.6%22%20fill%3D%22%23ffe14d%22%20opacity%3D%22.25%22/%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%227%22%20r%3D%222.3%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday work tool for a locomotive crew, clear and exact
+   IDEA графік руху / маршрутний лист: each day is a 24-hour track, trips drawn on it
+   PICTURE month of 24h tracks: work bars, night zones shaded, rest hatched; big month readout
+   COLOUR deep loco blue band, white ground, signal yellow accent, indigo for night
+   TYPE Unbounded 600 for figures + Manrope text
+   LAYOUT laptop: readout left, month graph right; phone: title, readout, graph, list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a140e);--ink:light-dark(#0f1a13,#e6f1ea);--mut:light-dark(#53665a,#93a89a);--line:light-dark(#d4e3d9,#22382a);--blue:light-dark(#0e5c33,#0c4427);--yel:#ffc400;--nt:light-dark(#e3e8f3,#16202e);--work:light-dark(#128a47,#5fd68f);--rest:light-dark(#93a89a,#56705e);--card:light-dark(#eff7f2,#122019);--sky1:light-dark(#dff3e6,#0f2418);--sky2:light-dark(#f6fbf7,#0a140e);--slp:light-dark(#6b5a48,#4a3f33);--smk:light-dark(#5d625f,#9aa19c);--hill1:light-dark(#9fd3a8,#1b3d26);--hill2:light-dark(#6fbf7f,#14301d);--pas:light-dark(#e0a100,#ffc400);--red:light-dark(#c8231a,#ff7a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:Unbounded,Manrope,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.05}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 16px;cursor:pointer;font-weight:600}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.pri{background:var(--yel);border-color:var(--yel);color:#10141c}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.splash{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 42%,#13a84e 0,#06642f 60%,#033d1c 100%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;transition:opacity .45s,visibility .45s;cursor:pointer}
+.splash.out{opacity:0;visibility:hidden}
+.slogo{width:min(46vw,190px);height:auto;filter:drop-shadow(0 12px 28px rgba(0,0,0,.45));animation:arrive .9s cubic-bezier(.2,.8,.2,1) both}
+.splash h2{font-size:clamp(28px,7vw,44px);margin:0;animation:rise .6s .35s both}
+.splash p{margin:0;font-size:17px;opacity:.85;animation:rise .6s .5s both}
+.srail{width:min(70vw,320px);height:4px;border-radius:2px;background:rgba(255,255,255,.15);overflow:hidden;margin-top:6px}
+.srail i{display:block;height:100%;width:100%;background:#e3ff3d;transform-origin:left;animation:load 1.5s .2s ease-in-out both}
+@keyframes arrive{from{transform:scale(.6) translateY(20px);opacity:0}}
+@keyframes rise{from{transform:translateY(12px);opacity:0}}
+@keyframes load{from{transform:scaleX(0)}}
+</style>
+<div class="splash" id="splash" role="presentation"><svg class="slogo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lb2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fd164"/><stop offset="1" stop-color="#04612b"/></linearGradient><linearGradient id="la2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3ff3d"/></linearGradient><linearGradient id="lm2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe14d" stop-opacity=".75"/><stop offset="1" stop-color="#ffb000" stop-opacity="0"/></linearGradient><linearGradient id="lw2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9eef8"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#c9d3e6"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#lb2)"/><circle cx="32" cy="29" r="22" fill="none" stroke="#003d18" stroke-opacity=".28" stroke-width="3.6"/><circle cx="32" cy="29" r="22" fill="none" stroke="url(#la2)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="100 139" transform="rotate(-90 32 29)"/><path d="M27.2 41 9 64h20.5L29.6 41zM36.8 41 55 64H34.5L34.4 41z" fill="url(#lm2)"/><path d="M22 64l7-19.5M42 64l-7-19.5" stroke="#fff" stroke-opacity=".45" stroke-width="1.2"/><path d="M23.5 44 24.6 22.5Q32 15.5 39.4 22.5L40.5 44z" fill="url(#lw2)"/><path d="M25.4 26Q32 19.8 38.6 26l.4 7.2H25z" fill="#053a1c"/><path d="M27 24.6Q32 20.8 35 22.6" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" stroke-linecap="round"/><path d="M23.6 41.2h16.8v2.8H23.6z" fill="url(#la2)"/><circle cx="27.6" cy="37.6" r="2" fill="#fff6c2"/><circle cx="36.4" cy="37.6" r="2" fill="#fff6c2"/><circle cx="27.6" cy="37.6" r="3.6" fill="#ffe14d" opacity=".25"/><circle cx="36.4" cy="37.6" r="3.6" fill="#ffe14d" opacity=".25"/><circle cx="32" cy="7" r="2.3" fill="#fff"/></svg><h2>Облік годин</h2><p>ТЧ-6 Здолбунів · локомотивні бригади</p><div class="srail"><i></i></div></div>
+
+<style>
+.top{background:var(--blue);color:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.top h1{font-size:clamp(24px,4vw,38px);margin:0}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:clamp(52px,7vw,64px);height:auto;flex:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+.sub{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.mnav{display:flex;align-items:center;gap:8px}
+.mnav button{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff;width:44px;padding:0}
+.mnav b{min-width:9.5em;text-align:center;font-size:18px}
+.tbtn{display:flex;gap:8px;flex-wrap:wrap}
+.top .ghost{background:transparent;border-color:rgba(255,255,255,.4);color:#fff}
+</style>
+<header class="band top">
+ <div class="wrap">
+  <div class="brand"><svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Логотип програми"><defs><linearGradient id="lb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fd164"/><stop offset="1" stop-color="#04612b"/></linearGradient><linearGradient id="la" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3ff3d"/></linearGradient><linearGradient id="lm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe14d" stop-opacity=".75"/><stop offset="1" stop-color="#ffb000" stop-opacity="0"/></linearGradient><linearGradient id="lw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9eef8"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#c9d3e6"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#lb)"/><circle cx="32" cy="29" r="22" fill="none" stroke="#003d18" stroke-opacity=".28" stroke-width="3.6"/><circle cx="32" cy="29" r="22" fill="none" stroke="url(#la)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="100 139" transform="rotate(-90 32 29)"/><path d="M27.2 41 9 64h20.5L29.6 41zM36.8 41 55 64H34.5L34.4 41z" fill="url(#lm)"/><path d="M22 64l7-19.5M42 64l-7-19.5" stroke="#fff" stroke-opacity=".45" stroke-width="1.2"/><path d="M23.5 44 24.6 22.5Q32 15.5 39.4 22.5L40.5 44z" fill="url(#lw)"/><path d="M25.4 26Q32 19.8 38.6 26l.4 7.2H25z" fill="#053a1c"/><path d="M27 24.6Q32 20.8 35 22.6" stroke="#fff" stroke-opacity=".5" stroke-width="1" fill="none" stroke-linecap="round"/><path d="M23.6 41.2h16.8v2.8H23.6z" fill="url(#la)"/><circle cx="27.6" cy="37.6" r="2" fill="#fff6c2"/><circle cx="36.4" cy="37.6" r="2" fill="#fff6c2"/><circle cx="27.6" cy="37.6" r="3.6" fill="#ffe14d" opacity=".25"/><circle cx="36.4" cy="37.6" r="3.6" fill="#ffe14d" opacity=".25"/><circle cx="32" cy="7" r="2.3" fill="#fff"/></svg><div><h1>Облік годин</h1><span class="sub">ТЧ-6 Здолбунів · локомотивні бригади</span></div></div>
+  <div class="mnav"><button id="prev" aria-label="Попередній місяць">‹</button><b id="mlabel">—</b><button id="next" aria-label="Наступний місяць">›</button></div>
+  <div class="tbtn"><button class="pri vb" id="voiceBtn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Сказати голосом</button><button class="ghost" id="addBtn">+ Вручну</button><button class="ghost" id="setBtn">Налаштування</button><button class="ghost" id="insBtn" hidden>Встановити</button></div>
+ </div>
+</header>
+
+<style>
+.scene{background:linear-gradient(180deg,var(--sky1) 0 55%,color-mix(in srgb,var(--hill2) 55%,var(--sky2)) 85%);border-bottom:4px solid var(--blue);overflow:hidden}
+.scene .wrap{position:relative}
+.scene svg{display:block;width:100%;aspect-ratio:640/210;min-height:150px;max-height:300px}
+.scene .wrap{max-width:920px}
+.scene .loco{transform-box:view-box;transform-origin:20px 150px;opacity:0}
+.scene .loco.go{opacity:1;animation:approach 2.4s cubic-bezier(.15,.6,.25,1) both!important}
+.smoke circle{transform-box:fill-box;transform-origin:center;opacity:0;animation:puff 3s linear infinite!important}
+.smoke circle:nth-child(2){animation-delay:.6s!important}.smoke circle:nth-child(3){animation-delay:1.2s!important}.smoke circle:nth-child(4){animation-delay:1.8s!important}.smoke circle:nth-child(5){animation-delay:2.4s!important}
+@keyframes puff{0%{transform:translate(0,0) scale(.6);opacity:0}10%{opacity:.85}100%{transform:translate(-70px,-38px) scale(3.4);opacity:0}}
+@keyframes approach{0%{transform:translate(-150px,-10px) scale(.18);opacity:0}12%{opacity:1}100%{transform:none;opacity:1}}
+</style>
+<div class="scene" aria-label="Тепловоз ЧМЕ3-1310"><div class="wrap">
+<svg viewBox="0 0 640 210" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Маневровий тепловоз ЧМЕ3-1310">
+ <defs>
+  <linearGradient id="sideG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a5527"/><stop offset="1" stop-color="#2a7a3a"/></linearGradient>
+  <linearGradient id="noseG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a9449"/><stop offset=".55" stop-color="#2d8440"/><stop offset="1" stop-color="#226a33"/></linearGradient>
+  <linearGradient id="winG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d7eef9"/><stop offset="1" stop-color="#4f7d99"/></linearGradient>
+  <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--hill1)"/><stop offset="1" stop-color="var(--hill2)"/></linearGradient>
+ </defs>
+ <path d="M0 120Q160 70 330 112T640 96V210H0z" fill="url(#hill)" opacity=".55"/>
+ <path d="M0 170Q200 150 640 160V210H0z" fill="var(--hill2)" opacity=".5"/>
+ <!-- rails converging to the left -->
+ <g stroke="var(--slp)" stroke-width="4" opacity=".75"><path d="M300 206l124 0M246 196l112 -1M200 187l100 -2M160 179l90 -2M126 173l80 -2M96 167l70 -2M70 162l62 -2M46 158l56 -2"/></g>
+ <g stroke="#8b928d" stroke-width="3.2" stroke-linecap="round"><path d="M330 210 0 146M410 210 0 132"/></g>
+ <g stroke="#c9ceca" stroke-width="1"><path d="M330 208.6 0 144.6M410 208.6 0 130.6"/></g>
+ <g class="loco">
+  <ellipse cx="290" cy="188" rx="160" ry="9" fill="#000" opacity=".22"/>
+  <!-- wheels -->
+  <g fill="#1f2321"><ellipse cx="270" cy="176" rx="12" ry="15"/><ellipse cx="240" cy="172" rx="11" ry="14"/><ellipse cx="212" cy="168" rx="10" ry="13"/><ellipse cx="160" cy="161" rx="9" ry="11"/><ellipse cx="138" cy="158" rx="8" ry="10"/><ellipse cx="118" cy="155" rx="7.5" ry="9.5"/></g>
+  <!-- bogie side frames with axle boxes and springs -->
+  <path d="M284 167 198 157V165L284 176z" fill="#2b302d"/>
+  <path d="M174 154 106 146V152L174 161z" fill="#2b302d"/>
+  <g fill="#454c48"><rect x="265" y="164" width="10" height="10" rx="1"/><rect x="235" y="160" width="10" height="10" rx="1"/><rect x="207" y="157" width="9" height="9" rx="1"/><rect x="155" y="151" width="9" height="9" rx="1"/><rect x="133" y="149" width="8" height="8" rx="1"/><rect x="113" y="147" width="8" height="8" rx="1"/></g>
+  <g stroke="#6d756f" stroke-width="1.6"><path d="M255 160v-6M252 160v-6M226 156v-6M223 156v-6M147 149v-5M145 149v-5"/></g>
+  <!-- frame side (red) -->
+  <path d="M296 150 104 132V146L296 172z" fill="#a8302a"/>
+  <path d="M296 150 104 132V134.5L296 153z" fill="#c95046"/>
+  <path d="M296 168 104 143.5V146L296 172z" fill="#6e1f1a"/>
+  <!-- cab side -->
+  <path d="M176 30 120 42V134L176 140z" fill="url(#sideG)"/>
+  <path d="M132 56 164 50V78L132 83z" fill="#24313a"/><path d="M132 56 164 50V78L132 83z" fill="url(#winG)" opacity=".55"/>
+  <path d="M134 86 162 81V128L134 130z" fill="none" stroke="#0e3f1e" stroke-width="1.2" opacity=".6"/>
+  <!-- cab front -->
+  <path d="M176 30h104v110H176z" fill="url(#noseG)"/>
+  <defs><clipPath id="w1"><rect x="186" y="38" width="38" height="28" rx="2"/></clipPath><clipPath id="w2"><rect x="234" y="38" width="38" height="28" rx="2"/></clipPath></defs>
+  <rect x="186" y="38" width="38" height="28" rx="2" fill="#2a3a44"/>
+  <rect x="234" y="38" width="38" height="28" rx="2" fill="#2a3a44"/>
+  <!-- crew in the cab -->
+  <g clip-path="url(#w2)">
+   <path d="M237 70Q238 57 253 56Q268 57 270 70z" fill="#1d2c4a"/>
+   <path d="M249 57h8l-4 6z" fill="#e8eef5"/>
+   <rect x="250" y="51" width="6" height="6" fill="#d8a77f"/>
+   <ellipse cx="253" cy="47.5" rx="5.6" ry="6.4" fill="#e2b48c"/>
+   <path d="M246.8 46Q247 39.5 253 39.3Q259.2 39.5 259.4 46z" fill="#16213b"/>
+   <path d="M245.5 46.2h15.4" stroke="#0d1528" stroke-width="1.6"/>
+   <rect x="251" y="42" width="4" height="2" rx=".6" fill="#e8c018"/>
+   <path d="M249.6 47.6h2.4M254 47.6h2.4" stroke="#5a3a26" stroke-width=".6" stroke-linecap="round"/>
+   <ellipse cx="250.9" cy="48.9" rx=".85" ry=".7" fill="#fff"/><ellipse cx="255.1" cy="48.9" rx=".85" ry=".7" fill="#fff"/>
+   <circle cx="251" cy="48.9" r=".55" fill="#2a1c14"/><circle cx="255.2" cy="48.9" r=".55" fill="#2a1c14"/>
+   <path d="M253.2 49.2 253.9 51.3 252.7 51.5" stroke="#b07d5a" stroke-width=".55" fill="none" stroke-linecap="round"/>
+   <path d="M251.4 52.6Q253 53.4 254.6 52.6" stroke="#9c5a48" stroke-width=".6" fill="none" stroke-linecap="round"/>
+   <ellipse cx="247.4" cy="49.4" rx=".9" ry="1.4" fill="#d8a77f"/><ellipse cx="258.6" cy="49.4" rx=".9" ry="1.4" fill="#d8a77f"/>
+  </g>
+  <g clip-path="url(#w1)">
+   <path d="M192 70Q194 59 206 58Q218 59 220 70z" fill="#1d2c4a"/>
+   <rect x="203" y="53" width="5" height="6" fill="#d8a77f"/>
+   <ellipse cx="205.5" cy="50" rx="5" ry="5.8" fill="#e2b48c"/>
+   <path d="M200 48.6Q200.4 43 205.5 42.8Q210.8 43 211.2 48.6z" fill="#16213b"/>
+   <path d="M211 48.8h4" stroke="#0d1528" stroke-width="1.6"/>
+   <path d="M207 49.6h2.2" stroke="#5a3a26" stroke-width=".55" stroke-linecap="round"/>
+   <ellipse cx="208.3" cy="50.8" rx=".7" ry=".65" fill="#fff"/><circle cx="208.6" cy="50.8" r=".5" fill="#2a1c14"/>
+   <path d="M210.4 50.4 11.9 52.2" stroke="none"/><path d="M210.3 50.3Q212.1 52 210.6 52.6" stroke="#b07d5a" stroke-width=".55" fill="#e2b48c"/>
+   <path d="M208.4 54Q209.4 54.4 210.2 53.9" stroke="#9c5a48" stroke-width=".55" fill="none" stroke-linecap="round"/>
+   <ellipse cx="203.2" cy="51.2" rx="1" ry="1.5" fill="#d8a77f"/>
+  </g>
+  <rect x="186" y="38" width="38" height="28" rx="2" fill="url(#winG)" opacity=".38"/>
+  <rect x="234" y="38" width="38" height="28" rx="2" fill="url(#winG)" opacity=".38"/>
+  <path d="M190 40h9l-8 22h-3zM238 40h9l-8 22h-3z" fill="#fff" opacity=".28"/>
+  <g fill="none" stroke="#173f22" stroke-width="2.2"><rect x="186" y="38" width="38" height="28" rx="2"/><rect x="234" y="38" width="38" height="28" rx="2"/></g>
+  <path d="M229 38v28" stroke="#173f22" stroke-width="3"/>
+  <path d="M202 66l14-10" stroke="#111" stroke-width="1.2" opacity=".6"/><path d="M250 66l14-10" stroke="#111" stroke-width="1.2" opacity=".6"/>
+  <!-- cab roof: flat with slight camber -->
+  <path d="M172 31H284V27Q228 22 172 27z" fill="#b7beb9"/>
+  <path d="M172 27 118 39.5V43L176 31z" fill="#8f9892"/>
+  <path d="M172 31H284" stroke="#6f7872" stroke-width="1"/>
+  <rect x="222" y="20" width="14" height="5" rx="1" fill="#59615c"/><circle cx="229" cy="22.5" r="2" fill="#fff6c4"/>
+  <!-- long hood side -->
+  <path d="M300 64 176 79V140L300 150z" fill="url(#sideG)"/>
+  <g stroke="#0c3f1d" stroke-width="1.4" opacity=".55"><path d="M290 70v73M285 71v72M280 71v72M275 72v71M270 73v70M265 73v70"/></g>
+  <g stroke="#0c3f1d" stroke-width="1.1" opacity=".45" fill="none"><path d="M254 76 216 81V137L254 141z"/><path d="M210 82 182 85V135L210 137z"/></g>
+  <g fill="#c9cec9" opacity=".7"><rect x="248" y="104" width="2.5" height="5" rx=".8"/><rect x="204" y="108" width="2.5" height="5" rx=".8"/></g>
+  <!-- hood roof, aligned with the nose -->
+  <path d="M300 63 176 78 184 72.5 308 57.5z" fill="#a9b1ab"/>
+  <g fill="#7d8780"><path d="M292 62 278 63.7 284 59.6 298 58zM270 64.6 256 66.3 262 62.2 276 60.6zM248 67.2 234 69 240 64.9 254 63.2zM220 70.5 206 72.2 212 68.1 226 66.4z"/></g>
+  <!-- exhaust stack and smoke -->
+  <path d="M281 62V51h10v10z" fill="#2a2f2c"/><path d="M279.5 48.5h13v3h-13z" fill="#1a1d1b"/>
+  <g class="smoke" fill="var(--smk)"><circle cx="286" cy="45" r="5"/><circle cx="286" cy="45" r="5"/><circle cx="286" cy="45" r="5"/><circle cx="286" cy="45" r="5"/><circle cx="286" cy="45" r="5"/></g>
+  <!-- nose -->
+  <path d="M300 150V65q0-7 7-7h100q7 0 7 7v85z" fill="url(#noseG)"/>
+  <path d="M303 58.6h108" stroke="#c3c9c5" stroke-width="2.4"/>
+  <rect x="300" y="96" width="114" height="26" fill="#e8c018"/>
+  <path d="M300 97 357 113 414 97V105L357 121 300 105z" fill="#b52a20"/>
+  <g stroke="#0c3f1d" stroke-width="1.6" opacity=".5"><path d="M343 126v22M348 126v22M353 126v22M358 126v22M363 126v22M368 126v22"/></g>
+  <circle cx="357" cy="76" r="11" fill="#9aa39d"/><circle cx="357" cy="76" r="9" fill="#2a2f2c"/><circle cx="357" cy="76" r="7" fill="#fff4b8"/><circle cx="355" cy="74" r="2.4" fill="#fff"/>
+  <g><circle cx="314" cy="138" r="4.2" fill="#9aa39d"/><circle cx="314" cy="138" r="3" fill="#fff4b8"/><circle cx="400" cy="138" r="4.2" fill="#9aa39d"/><circle cx="400" cy="138" r="3" fill="#fff4b8"/></g>
+  <!-- buffer beam -->
+  <path d="M288 150h138v26H288z" fill="#e2521d"/>
+  <path d="M288 150h138v3H288z" fill="#f07a4c"/>
+  <rect x="334" y="155" width="46" height="12" rx="1" fill="#f4f4f0"/>
+  <text x="357" y="164" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="8.2" fill="#a8302a">ЧМЕ3-1310</text>
+  <path d="M288 176h138v7H288z" fill="#f4f4f0"/>
+  <g fill="#b52a20"><path d="M288 176h10v7h-10zM308 176h10v7h-10zM328 176h10v7h-10zM348 176h10v7h-10zM368 176h10v7h-10zM388 176h10v7h-10zM408 176h10v7h-10z"/></g>
+  <rect x="349" y="168" width="16" height="13" rx="1.5" fill="#2a2f2c"/>
+  <g fill="#3a403c"><circle cx="298" cy="163" r="6"/><circle cx="416" cy="163" r="6"/></g><g fill="#6d756f"><circle cx="298" cy="163" r="3"/><circle cx="416" cy="163" r="3"/></g>
+  <!-- handrails -->
+  <g stroke="#e3c400" stroke-width="2.2" fill="none" stroke-linecap="round">
+   <path d="M286 104H428M286 104 176 114"/>
+   <path d="M290 104v46M322 104v46M392 104v46M424 104v46M260 106.6v40M230 109.4v36M200 112.2v32"/>
+  </g>
+  <text x="240" y="100" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="9" fill="#f4f4f0" transform="skewY(-4.6) translate(0 19)">ЧМЕ3-1310</text>
+ </g>
+</svg>
+</div></div>
+
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:820px){.main{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(44px,7vw,64px);margin:4px 0 2px;white-space:nowrap}
+.big small{font-size:.4em;color:var(--mut);font-family:Manrope,sans-serif;font-weight:600;letter-spacing:0}
+.lbl{color:var(--mut);font-size:14px}
+.meter{height:12px;border-radius:6px;background:var(--card);border:1px solid var(--line);overflow:hidden;margin:12px 0 6px;position:relative}
+.meter i{display:block;height:100%;background:var(--work)}
+.meter i.ov{background:var(--red)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:18px}
+.figs div{background:var(--bg);padding:12px 14px}
+.figs .num{font-size:22px;display:block;margin-top:2px;white-space:nowrap}
+.pay{margin-top:18px;padding:16px;border-radius:12px;background:var(--card)}
+.pay .num{font-size:28px;white-space:nowrap}
+.pay table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+.pay td{padding:4px 0;border-top:1px solid var(--line)}
+.pay td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.store{font-size:13px;color:var(--mut);margin-top:12px}
+</style>
+<main class="band"><div class="wrap main">
+ <section aria-label="Підсумок місяця">
+  <div class="lbl">Відпрацьовано за місяць (робота + пасажиром)</div>
+  <div class="big num" id="tot">0:00 <small>год</small></div>
+  <div class="meter"><i id="mbar" style="width:0"></i></div>
+  <div class="lbl" id="normTxt">Норму не задано</div>
+  <div class="figs">
+   <div><span class="lbl">Нічні 22–06</span><span class="num" id="fNight">0:00</span></div>
+   <div><span class="lbl">Вечірні 18–22</span><span class="num" id="fEve">0:00</span></div>
+   <div><span class="lbl">Пасажиром</span><span class="num" id="fPass">0:00</span></div>
+   <div><span class="lbl">Відпочинок в обороті</span><span class="num" id="fRest">0:00</span></div>
+   <div><span class="lbl">Поїздок</span><span class="num" id="fCnt">0</span></div>
+   <div><span class="lbl">Понаднормові</span><span class="num" id="fOt">—</span></div>
+  </div>
+  <div class="pay">
+   <div class="lbl">Нараховано приблизно</div>
+   <div class="num" id="pBrut">0 ₴</div>
+   <table id="payT"></table>
+  </div>
+  <div class="store" id="store">Дані зберігаються на цьому телефоні.</div>
+ </section>
+
+<style>
+.gh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.gh h2{font-size:20px;margin:0}
+.key{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.key span::before{content:"";display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.grid{display:grid;grid-template-columns:3.6em minmax(0,1fr) 3.4em;column-gap:8px;font-size:13px}
+.axis{grid-column:2;position:relative;height:18px;color:var(--mut)}
+.axis span{position:absolute;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.d{display:contents}
+.d .dn{color:var(--mut);white-space:nowrap;line-height:22px}
+.d.we .dn{color:var(--ink);font-weight:700}
+.d.today .dn{color:var(--ink);font-weight:700;text-decoration:underline 2px var(--yel)}
+.trk{position:relative;height:16px;margin:3px 0;border-radius:3px;background:linear-gradient(90deg,var(--nt) 0 25%,transparent 25% 91.667%,var(--nt) 91.667%);box-shadow:inset 0 -1px 0 var(--line)}
+.trk b{position:absolute;top:2px;bottom:2px;border-radius:3px;background:var(--work);cursor:pointer}
+.trk b.ps{background:var(--pas)}
+.trk b.r{background:repeating-linear-gradient(135deg,var(--rest) 0 3px,transparent 3px 6px);border:1px solid var(--rest)}
+.d .dh{text-align:right;line-height:22px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ex{font-size:13px;color:var(--mut);margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ex button{min-height:36px;font-size:14px}
+</style>
+ <section aria-label="Графік місяця">
+  <div class="gh"><h2 id="gTitle">Графік місяця</h2>
+   <div class="key"><span style="--c:var(--work)">Робота</span><span style="--c:var(--pas)">Пасажиром</span><span style="--c:repeating-linear-gradient(135deg,var(--rest) 0 3px,transparent 3px 6px)">Відпочинок</span><span style="--c:var(--nt)">Ніч</span></div></div>
+  <div class="grid" id="graph"></div>
+  <div class="ex" id="exLine" hidden>Зараз показано приклади поїздок. <button id="clrEx">Прибрати приклади</button></div>
+ </section>
+</div></main>
+
+<style>
+.list h2{font-size:22px;margin:0 0 12px}
+.lh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.lh div{display:flex;gap:8px;flex-wrap:wrap}
+table.t{width:100%;border-collapse:collapse;font-size:15px}
+.t th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:8px 6px;border-bottom:2px solid var(--ink)}
+.t td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.t .n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.t .nw{white-space:nowrap}
+.t .act{text-align:right;white-space:nowrap}
+.t .act button{min-height:36px;padding:0 10px;font-size:14px}
+.pos{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;border-radius:9px;background:var(--yel);color:#10141c}
+.pos.p{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.empty{padding:28px 0;color:var(--mut)}
+@media(max-width:600px){.t{font-size:14px}.t thead{display:none}.t tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.t td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.t td::before{content:attr(data-l);color:var(--mut);text-align:left}.t .act{justify-content:flex-end}.t .act::before{content:none}}
+</style>
+<section class="band list" style="padding-top:0"><div class="wrap">
+ <div class="lh"><h2>Поїздки місяця</h2><div><button id="csvBtn">Завантажити CSV</button><button id="copyBtn">Копіювати таблицю</button><button id="bakBtn">Зберегти копію</button><button id="resBtn">Відновити з копії</button><input type="file" id="resFile" accept=".json,application/json" hidden></div></div>
+ <table class="t"><thead><tr><th>Дата</th><th>Поїзд / маршрут</th><th>Явка → кінець</th><th class="n">Години</th><th class="n">Ніч</th><th class="n">Відпоч.</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+</div></section>
+
+<style>
+dialog{border:0;border-radius:16px;padding:0;width:min(560px,calc(100vw - 24px));background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(8,14,30,.55)}
+.dlg{padding:20px}
+.dlg h2{font-size:22px;margin:0 0 14px}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fg .w{grid-column:1/-1}
+@media(max-width:480px){.fg{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-size:14px;font-weight:600}
+label input,label select{display:block;width:100%;margin-top:4px;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px;margin:0}
+legend{font-size:14px;font-weight:700;padding:0 6px}
+.hint{font-size:13px;color:var(--mut);margin:4px 0 0}
+.err{color:var(--red);font-size:14px;min-height:1.5em;margin:8px 0 0}
+.dbtn{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:12px}
+.calc{font-size:14px;background:var(--card);border-radius:10px;padding:10px 12px;margin-top:12px}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 8px 8px 16px;border-radius:12px;display:flex;gap:12px;align-items:center;font-size:15px;z-index:9;max-width:calc(100vw - 24px)}
+.toast button{min-height:36px;background:var(--yel);color:#10141c;border:0}
+</style>
+<dialog id="tripDlg"><form class="dlg" id="tripF" novalidate>
+ <h2 id="tripH">Нова поїздка</h2>
+ <div class="fg">
+  <label>Посада<select id="fPos"><option value="m">Машиніст</option><option value="p">Помічник машиніста</option></select></label>
+  <label>Вид роботи<select id="fKind"><option value="train">Поїзна</option><option value="shunt">Маневрова</option><option value="idle">Простій / резерв</option><option value="pass">Пасажиром</option></select></label>
+  <label>Номер поїзда<input id="fTrain" inputmode="numeric" autocomplete="off"></label>
+  <label>Локомотив<input id="fLoco" placeholder="ЧМЕ3-5124" autocomplete="off"></label>
+  <label>Маршрут<input id="fRoute" placeholder="Здолбунів – Ковель" autocomplete="off"></label>
+  <fieldset class="w"><legend>Пасажиром до місця роботи</legend>
+   <div class="fg"><label>Явка, виїзд<input type="datetime-local" id="fPs"></label><label>Прибуття<input type="datetime-local" id="fPe"></label></div>
+   <p class="hint">Якщо їхали пасажиром — явка тут. Якщо ні, залиште порожнім.</p></fieldset>
+  <fieldset class="w"><legend>Робота</legend>
+   <div class="fg"><label>Початок роботи<input type="datetime-local" id="fStart" required></label><label>Кінець роботи<input type="datetime-local" id="fEnd" required></label></div></fieldset>
+  <fieldset class="w"><legend>Відпочинок у пункті обороту</legend>
+   <div class="fg"><label>Початок<input type="datetime-local" id="fRs"></label><label>Кінець<input type="datetime-local" id="fRe"></label></div>
+   <p class="hint">Не входить у робочий час. Залиште порожнім, якщо відпочинку не було.</p></fieldset>
+  <fieldset class="w"><legend>Пасажиром додому</legend>
+   <div class="fg"><label>Відправлення<input type="datetime-local" id="fBs"></label><label>Прибуття додому<input type="datetime-local" id="fBe"></label></div></fieldset>
+  <label class="w" style="display:flex;align-items:center;gap:10px;font-weight:600"><input type="checkbox" id="fDiet" style="width:22px;height:22px;margin:0;min-height:0"> Нараховувати розʼїзні (до 12 год / понад 12 год)</label>
+ </div>
+ <div class="calc" id="fCalc">Вкажіть явку і кінець роботи.</div>
+ <p class="err" id="fErr"></p>
+ <div class="dbtn"><button type="button" id="fCancel">Скасувати</button><button class="pri" type="submit">Зберегти</button></div>
+</form></dialog>
+
+<dialog id="setDlg"><form class="dlg" id="setF" novalidate>
+ <h2>Налаштування</h2>
+ <div class="fg">
+  <label>Тариф помічника, ₴/год<input type="number" step="0.01" min="0" id="sRp" inputmode="decimal"></label>
+  <label>Тариф машиніста, ₴/год<input type="number" step="0.01" min="0" id="sRm" inputmode="decimal" placeholder="з корішка"></label>
+  <label>Коеф. маневрової і доплат<input type="number" step="0.01" min="0" id="sKa" inputmode="decimal"></label>
+  <label>Коеф. «пасажиром»<input type="number" step="0.01" min="0" id="sKp" inputmode="decimal"></label>
+  <label>Нічні (22–06), %<input type="number" step="1" min="0" id="sNp" inputmode="decimal"></label>
+  <label>Вечірні (18–22), %<input type="number" step="1" min="0" id="sEp" inputmode="decimal"></label>
+  <label>Вислуга років, %<input type="number" step="1" min="0" id="sVp" inputmode="decimal"></label>
+  <label>Надбавка за клас, %<input type="number" step="1" min="0" id="sCp" inputmode="decimal"></label>
+  <label>Премія, %<input type="number" step="1" min="0" id="sPp" inputmode="decimal"></label>
+  <label>Профспілка, %<input type="number" step="0.1" min="0" id="sUn" inputmode="decimal"></label>
+  <label>Розʼїзні до 12 год, ₴<input type="number" step="1" min="0" id="sD1" inputmode="decimal"></label>
+  <label>Розʼїзні понад 12 год, ₴<input type="number" step="1" min="0" id="sD2" inputmode="decimal"></label>
+  <label>Лікарняна каса, ₴<input type="number" step="1" min="0" id="sSick" inputmode="decimal"></label>
+  <label>Аванс, ₴<input type="number" step="1" min="0" id="sAv" inputmode="decimal"></label>
+  <label class="w">Норма годин на <span id="sNm">місяць</span><input type="number" step="0.1" min="0" id="sNorm" inputmode="decimal" placeholder="авто"></label>
+ </div>
+ <p class="hint">Значення взяті з корішка за листопад 2026. Маневрова оплачується за тарифом × коефіцієнт (62,82 × 1,15 ≈ 72,24 ₴/год), від цієї ж ставки рахуються нічні, вечірні, вислуга, клас, премія і доплата за надурочні 100%. Норма рахується сама: робочі дні з понеділка по пʼятницю × 8 год. Впишіть число, лише якщо в корішку інша норма; порожнє поле — автоматично. Розрахунок приблизний: поділ дня й мат. допомогу бухгалтерія додає окремо.</p>
+ <div class="dbtn"><button type="button" id="sCancel">Скасувати</button><button class="pri" type="submit">Зберегти</button></div>
+</form></dialog>
+
+<style>
+.vbox{width:100%;min-height:150px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);font:inherit;font-size:17px;line-height:1.45;resize:vertical;margin-top:6px}
+.vb{display:inline-flex;align-items:center;gap:8px}
+.vrow{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:14px;text-align:center}
+.mic{width:84px;height:84px;border-radius:50%;padding:0;display:grid;place-items:center;background:var(--yel);border:0;color:#10141c;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.mic svg{width:38px;height:38px}
+.mic.on{background:var(--red);color:#fff;animation:pulse 1.2s infinite}
+.mic.off{background:var(--card);color:var(--mut);border:1px solid var(--line);box-shadow:none}
+#micTxt{font-weight:700;font-size:16px}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(200,35,26,.18)}}
+.part{color:var(--mut);font-style:italic;font-size:15px;min-height:1.4em;margin-top:6px}
+.eg{font-size:14px;color:var(--mut);background:var(--card);border-left:3px solid var(--yel);padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0 0}
+.vres{margin-top:12px;display:grid;gap:8px}
+.vres div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+.vres b{font-size:15px}
+</style>
+<dialog id="voiceDlg"><form class="dlg" id="voiceF" novalidate>
+ <h2>Розкажіть про поїздку</h2>
+ <div class="vrow"><button type="button" class="mic" id="micBtn" aria-label="Мікрофон"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button><span id="micTxt">Натисніть і говоріть</span>
+  <span class="hint" id="micHint"></span></div>
+ <label for="vText" style="margin-top:12px">Текст (можна виправити руками). Що було: поїзна чи маневрова, поїзд, локомотив, маршрут, явка, кінець роботи, відпочинок в обороті</label>
+ <textarea id="vText" class="vbox" style="min-height:110px" placeholder="Тут з’явиться сказане…"></textarea>
+ <div class="part" id="vPart"></div>
+ <p class="eg">Говоріть коротко й по черзі. Наприклад: «Вчора явка о 18:40, поїзд 2306, тепловоз 2ТЕ116-1077, Здолбунів – Ковель. Відпочивав в обороті з 23:10 до 3:40, закінчив роботу сьогодні о 9:15». Якщо їхали пасажиром: «Явка о 5:20, пасажиром до Ковеля, прибув о 8:00, працював до 20:00, додому пасажиром о 21:10, приїхав о 23:40». </p>
+ <div class="vres" id="vRes"></div>
+ <p class="err" id="vErr"></p>
+ <div class="dbtn"><button type="button" id="vCancel">Закрити</button><button class="pri" type="submit" id="vGo">Розібрати</button></div>
+</form></dialog>
+
+<div class="toast" id="toast" hidden><span id="tMsg"></span><button id="tUndo">Повернути</button></div>
+
 <script>
-var APP="https://claude.ai/artifact/S5zGAcEXR9MB5QohRRzmsh";
-if(matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches||navigator.standalone)location.replace(APP);
+{
+const $=id=>document.getElementById(id);
+const MON=['Січень','Лютий','Березень','Квітень','Травень','Червень','Липень','Серпень','Вересень','Жовтень','Листопад','Грудень'];
+const MONG=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'];
+const WD=['нд','пн','вт','ср','чт','пт','сб'];
+const H=36e5;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd=s=>{if(!s)return null;const m=/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/.exec(s);return m?new Date(+m[1],m[2]-1,+m[3],+m[4],+m[5]):null};
+const p2=n=>String(n).padStart(2,'0');
+const ds=d=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`;
+const dts=d=>`${ds(d)}T${p2(d.getHours())}:${p2(d.getMinutes())}`;
+const hm=ms=>{const m=Math.round(ms/6e4);return `${Math.floor(m/60)}:${p2(m%60)}`};
+const tm=d=>`${p2(d.getHours())}:${p2(d.getMinutes())}`;
+const money=v=>Math.round(v).toLocaleString('uk-UA')+' ₴';
+const mk=(y,m)=>`${y}-${p2(m+1)}`;
+
+// sample data, shown until the person adds their own
+const ex=[
+ ['p','','ЧМЕ3-5124','Маневрова, ст. Здолбунів','2026-11-24T07:40','2026-11-24T19:55','','','shunt'],
+ ['p','2304','2ТЕ116-1077','Здолбунів – Ковель','2026-11-25T19:30','2026-11-26T09:05','2026-11-25T23:50','2026-11-26T03:30','train'],
+ ['p','','ЧМЕ3-5124','Маневрова, ст. Здолбунів','2026-11-27T19:45','2026-11-28T08:00','','','shunt'],
+ ['p','2311','М62-1394','Шепетівка – Здолбунів','2026-11-29T07:40','2026-11-29T16:10','','','train','2026-11-29T05:20','2026-11-29T07:10','2026-11-29T17:05','2026-11-29T19:00'],
+ ['p','','ЧМЕ3-3961','Маневрова, ст. Здолбунів','2026-12-01T07:40','2026-12-01T19:50','','','shunt'],
+ ['p','2306','2ТЕ116-1077','Здолбунів – Ковель','2026-12-02T18:40','2026-12-03T09:15','2026-12-02T23:10','2026-12-03T03:40','train']
+].map((a,i)=>({id:'ex'+i,ex:true,pos:a[0],train:a[1],loco:a[2],route:a[3],start:a[4],end:a[5],rs:a[6],re:a[7],kind:a[8],diet:true,ps:a[9]||'',pe:a[10]||'',bs:a[11]||'',be:a[12]||''}));
+
+// rates from the November 2026 payslip (помічник машиніста тепловоза)
+const DEF={v:2,rp:62.82,rm:0,ka:1.15,kp:1.25,np:40,ep:20,vp:20,cp:5,pp:30,d1:75,d2:150,un:1,sick:150,avans:3600,norms:{}};
+const KIND={train:['Поїзна','train'],shunt:['Маневрова','shunt'],idle:['Простій / резерв','idle'],pass:['Пасажиром','pass']};
+function migrate(v){
+ if(!v.set||v.set.v!==2){const n={...(v.set&&v.set.norms||{})};if(n['2026-12']===168)delete n['2026-12'];v.set={...DEF,norms:{...DEF.norms,...n}}}
+ if(!v.set.nf){if(v.set.norms&&v.set.norms['2026-11']===167)delete v.set.norms['2026-11'];v.set.nf=1}
+ for(const t of v.trips){if(!t.kind)t.kind='train';if(t.diet===undefined)t.diet=true}
+ return v;
+}
+let st={trips:ex.slice(),set:{...DEF,norms:{...DEF.norms}}};
+const now=new Date();let vy=now.getFullYear(),vm=now.getMonth();
+let editId=null,undo=null;
+
+// ---- calculations ----
+function work(t){
+ const s=pd(t.start),e=pd(t.end);if(!s||!e||e<=s)return [];
+ const rs=pd(t.rs),re=pd(t.re);
+ if(rs&&re&&re>rs&&rs>=s&&re<=e)return [[s,rs],[re,e]].filter(x=>x[1]>x[0]);
+ return [[s,e]];
+}
+function rest(t){const rs=pd(t.rs),re=pd(t.re),s=pd(t.start),e=pd(t.end);return rs&&re&&s&&e&&re>rs&&rs>=s&&re<=e?[[rs,re]]:[]}
+const ov=(a,b,c,d)=>Math.max(0,Math.min(b,d)-Math.max(a,c));
+function night(iv){
+ let n=0;for(const [a,b] of iv){const d=new Date(a.getFullYear(),a.getMonth(),a.getDate()-1);
+  while(d<b){const ns=new Date(d.getFullYear(),d.getMonth(),d.getDate(),22),ne=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1,6);n+=ov(a,b,ns,ne);d.setDate(d.getDate()+1)}}
+ return n;
+}
+function evening(iv){
+ let n=0;for(const [a,b] of iv){const d=new Date(a.getFullYear(),a.getMonth(),a.getDate());
+  while(d<b){n+=ov(a,b,new Date(d.getFullYear(),d.getMonth(),d.getDate(),18),new Date(d.getFullYear(),d.getMonth(),d.getDate(),22));d.setDate(d.getDate()+1)}}
+ return n;
+}
+const sum=iv=>iv.reduce((x,[a,b])=>x+(b-a),0);
+function pass(t){return [[pd(t.ps),pd(t.pe)],[pd(t.bs),pd(t.be)]].filter(([a,b])=>a&&b&&b>a)}
+function calc(t){const w=work(t),p=pass(t),pp=p.length?p:[[0,0]],a=Math.min(+pd(t.start),...p.map(x=>+x[0])),b=Math.max(+pd(t.end),...p.map(x=>+x[1]));return {w:sum(w),p:sum(p),n:night(w),e:evening(w),r:sum(rest(t)),span:b-a,a:new Date(a),b:new Date(b)}}
+const first=t=>{const a=pd(t.ps),s=pd(t.start);return a&&s&&a<s?a:s};
+function autoNorm(y,m){let n=0;const d=new Date(y,m,1);while(d.getMonth()===m){const w=d.getDay();if(w&&w<6)n++;d.setDate(d.getDate()+1)}return n*8}
+const inMonth=t=>{const s=first(t);return s&&s.getFullYear()===vy&&s.getMonth()===vm};
+
+// ---- storage ----
+function saveLocal(){try{localStorage.setItem('uzHours',JSON.stringify(st))}catch(e){}}
+function save(){saveLocal();storeLine()}
+function storeLine(){const b=st.set.lastBak;$('store').textContent='Дані зберігаються на цьому телефоні. '+(b?'Остання копія: '+new Date(b).toLocaleDateString('uk-UA')+'.':'Копії ще не робили — натисніть «Зберегти копію».')}
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+try{const raw=localStorage.getItem('uzHours');if(raw){const v=JSON.parse(raw);if(v&&Array.isArray(v.trips))st=migrate(v)}}catch(e){}
+
+// ---- render ----
+function render(){
+ const y=vy,m=vm,key=mk(y,m),S=st.set;
+ $('mlabel').textContent=`${MON[m]} ${y}`;
+ const list=st.trips.filter(inMonth).sort((a,b)=>a.start<b.start?-1:1);
+ let W=0,N=0,R=0,E=0,PS=0,base=0,rkW=0,rkN=0,rkE=0,rkAll=0,dietS=0,dN1=0,dN2=0,noRate=false;
+ for(const t of list){const c=calc(t),T=t.pos==='m'?+S.rm||0:+S.rp||0,rk=T*(+S.ka||1),h=c.w/H;
+  if(!T)noRate=true;
+  const mult=t.kind==='shunt'?(+S.ka||1):t.kind==='pass'?(+S.kp||1):1;
+  W+=c.w+c.p;PS+=c.p;N+=c.n;E+=c.e;R+=c.r;base+=h*T*mult+c.p/H*T*(+S.kp||1);rkAll+=(h+c.p/H)*rk;
+  if(t.kind!=='idle'){rkW+=h*rk;rkN+=c.n/H*rk;rkE+=c.e/H*rk}
+  if(t.diet!==false){if(c.span>12*H){dietS+=+S.d2||0;dN2++}else{dietS+=+S.d1||0;dN1++}}}
+ $('tot').innerHTML=`${hm(W)} <small>год</small>`;
+ $('fNight').textContent=hm(N);$('fEve').textContent=hm(E);$('fPass').textContent=hm(PS);$('fRest').textContent=hm(R);$('fCnt').textContent=list.length;
+ const manual=(S.norms||{})[key],norm=manual!=null&&manual!==''?+manual:autoNorm(y,m),wh=W/H,otH=norm?Math.max(0,wh-norm):0;
+ const bar=$('mbar');
+ if(norm){bar.style.width=Math.min(100,wh/norm*100)+'%';bar.className=wh>norm?'ov':'';
+  const how=manual!=null&&manual!==''?'задана вручну':`${norm/8} роб. днів пн–пт × 8`;$('normTxt').textContent=(wh>norm?`Норма ${norm} год (${how}) виконана, понад норму ${hm(otH*H)}`:`Норма ${norm} год (${how}), лишилось ${hm((norm-wh)*H)}`);
+  $('fOt').textContent=hm(otH*H)}
+ else{bar.style.width='0';$('normTxt').textContent='Норму не задано — вкажіть у налаштуваннях';$('fOt').textContent='—'}
+ const rkAvg=wh?rkAll/wh:0,P=v=>(+v||0)/100;
+ const otPay=otH*rkAvg,nPay=rkN*P(S.np),ePay=rkE*P(S.ep),vPay=Math.min(wh,norm||wh)*rkAvg*P(S.vp),cPay=rkW*P(S.cp),pPay=rkW*P(S.pp);
+ const brut=base+otPay+nPay+ePay+vPay+cPay+pPay+dietS;
+ const pdfo=brut*.18,vz=brut*.05,un=(brut-dietS)*P(S.un),sick=list.length?+S.sick||0:0,ded=pdfo+vz+un+sick,net=brut-ded,av=+S.avans||0;
+ $('pBrut').textContent=money(brut);
+ const rows=[[`Оплата за години (${hm(W)}, з них пас. ${hm(PS)})`,base],[`Доплата за надурочні 100% (${hm(otH*H)})`,otPay],[`Нічні ${S.np||0}% (${hm(N)})`,nPay],[`Вечірні ${S.ep||0}% (${hm(E)})`,ePay],
+  [`Вислуга років ${S.vp||0}%`,vPay],[`Надбавка за клас ${S.cp||0}%`,cPay],[`Премія ${S.pp||0}%`,pPay],[`Розʼїзні (${dN2}×${S.d2||0} + ${dN1}×${S.d1||0})`,dietS],
+  ['ПДФО 18%',-pdfo],['Військовий збір 5%',-vz],[`Профспілка ${S.un||0}%`,-un],['Лікарняна каса',-sick],['Разом на руки ≈',net],[`Без авансу ${money(av)} — до виплати ≈`,net-av]];
+ $('payT').innerHTML=rows.map((r,i)=>`<tr${i>=12?' style="font-weight:700"':''}><td>${esc(r[0])}</td><td>${r[1]<0?'−':''}${money(Math.abs(r[1]))}</td></tr>`).join('')+(noRate?'<tr><td colspan="2" style="color:var(--red)">Не задано тариф машиніста — вкажіть у налаштуваннях</td></tr>':'');
+ // graph
+ $('gTitle').textContent=`Графік: ${MON[m].toLowerCase()}`;
+ const days=new Date(y,m+1,0).getDate(),all=st.trips;
+ let g='<div></div><div class="axis">'+[0,6,12,18,24].map(h=>`<span style="left:${h/24*100}%">${h}</span>`).join('')+'</div><div></div>';
+ for(let d=1;d<=days;d++){
+  const a=new Date(y,m,d),b=new Date(y,m,d+1),wd=a.getDay();let segs='',dw=0;
+  for(const t of all){
+   for(const [s,e] of work(t)){const o=ov(s,e,a,b);if(!o)continue;dw+=o;const l=(Math.max(s,a)-a)/864e5*100;segs+=`<b data-id="${esc(t.id)}" style="left:${l}%;width:${o/864e5*100}%" title="${esc(t.train)} ${esc(t.route)}"></b>`}
+   for(const [s,e] of pass(t)){const o=ov(s,e,a,b);if(!o)continue;dw+=o;const l=(Math.max(s,a)-a)/864e5*100;segs+=`<b class="ps" data-id="${esc(t.id)}" style="left:${l}%;width:${o/864e5*100}%" title="Пасажиром"></b>`}
+   for(const [s,e] of rest(t)){const o=ov(s,e,a,b);if(!o)continue;const l=(Math.max(s,a)-a)/864e5*100;segs+=`<b class="r" data-id="${esc(t.id)}" style="left:${l}%;width:${o/864e5*100}%"></b>`}
+  }
+  const cls=(wd===0||wd===6?' we':'')+(ds(a)===ds(now)?' today':'');
+  g+=`<div class="d${cls}"><div class="dn">${d} ${WD[wd]}</div><div class="trk">${segs}</div><div class="dh">${dw?hm(dw):''}</div></div>`;
+ }
+ $('graph').innerHTML=g;
+ $('exLine').hidden=!st.trips.some(t=>t.ex);
+ // table
+ $('rows').innerHTML=list.length?list.map(t=>{const c=calc(t),s=c.a,e=c.b,ws=pd(t.start),we=pd(t.end);
+  const same=ds(s)===ds(e);
+  return `<tr><td data-l="Дата" class="nw">${s.getDate()} ${MONG[s.getMonth()]} <span class="pos ${t.pos}">${t.pos==='p'?'пом.':'маш.'}</span></td>
+  <td data-l="Поїзд">${t.train?'№'+esc(t.train)+' ':''}${esc(t.route)}<br><span class="lbl">${esc((KIND[t.kind]||KIND.train)[0])}${t.loco?' · '+esc(t.loco):''}</span></td>
+  <td data-l="Явка → кінець" class="nw">${tm(s)} → ${tm(e)}${same?'':` <span class="lbl">(${e.getDate()}.${p2(e.getMonth()+1)})</span>`}${c.p?`<br><span class="lbl">робота ${tm(ws)}–${tm(we)} · пас. ${hm(c.p)}</span>`:''}</td>
+  <td data-l="Робота" class="n"><b>${hm(c.w+c.p)}</b></td><td data-l="Ніч" class="n">${hm(c.n)}</td><td data-l="Відпочинок" class="n">${c.r?hm(c.r):'—'}</td>
+  <td class="act"><button data-ed="${esc(t.id)}">Змінити</button> <button data-del="${esc(t.id)}">Видалити</button></td></tr>`}).join('')
+  :`<tr><td colspan="7" class="empty">У цьому місяці поїздок ще немає. Натисніть «+ Поїздка».</td></tr>`;
+}
+
+// ---- trip dialog ----
+const F=['Pos','Kind','Train','Loco','Route','Ps','Pe','Start','End','Rs','Re','Bs','Be'],K=['pos','kind','train','loco','route','ps','pe','start','end','rs','re','bs','be'];
+function openTrip(t){
+ editId=t?.id||null;$('tripH').textContent=editId?'Змінити поїздку':t?'Перевірте і збережіть':'Нова поїздка';$('fErr').textContent='';
+ const last=st.trips.filter(x=>!x.ex).sort((a,b)=>a.start<b.start?1:-1)[0];
+ const d=new Date();d.setMinutes(Math.floor(d.getMinutes()/5)*5,0,0);
+ const v=t||{pos:last?.pos||'p',kind:last?.kind||'train',train:'',loco:last?.loco||'',route:last?.route||'',start:'',end:'',rs:'',re:'',ps:'',pe:'',bs:'',be:'',diet:true};
+ F.forEach((f,i)=>$('f'+f).value=v[K[i]]||'');if(!v.kind)$('fKind').value='train';$('fDiet').checked=v.diet!==false;
+ live();$('tripDlg').showModal();
+}
+function read(){const o={};F.forEach((f,i)=>o[K[i]]=$('f'+f).value.trim());o.diet=$('fDiet').checked;return o}
+function check(o){
+ const s=pd(o.start),e=pd(o.end);
+ if(!s||!e)return 'Вкажіть початок і кінець роботи.';
+ if(e<=s)return 'Кінець роботи має бути пізніше за початок.';
+ if(e-s>36*H)return 'Між початком і кінцем роботи понад 36 годин — перевірте дати.';
+ if(o.ps||o.pe){const a=pd(o.ps),b=pd(o.pe);if(!a||!b)return 'Пасажиром туди: заповніть і виїзд, і прибуття.';if(b<=a)return 'Пасажиром туди: прибуття має бути пізніше за виїзд.';if(b>s)return 'Прибуття пасажиром має бути не пізніше за початок роботи.'}
+ if(o.bs||o.be){const a=pd(o.bs),b=pd(o.be);if(!a||!b)return 'Пасажиром додому: заповніть і відправлення, і прибуття.';if(b<=a)return 'Пасажиром додому: прибуття має бути пізніше за відправлення.';if(a<e)return 'Відправлення додому має бути не раніше за кінець роботи.'}
+ if(o.rs||o.re){const rs=pd(o.rs),re=pd(o.re);
+  if(!rs||!re)return 'Заповніть і початок, і кінець відпочинку.';
+  if(re<=rs)return 'Кінець відпочинку має бути пізніше за початок.';
+  if(rs<s||re>e)return 'Відпочинок має бути між початком і кінцем роботи.'}
+ return '';
+}
+function live(){
+ const o=read(),err=check(o);
+ if(err){$('fCalc').textContent=o.start&&o.end?err:'Вкажіть початок і кінець роботи.';return}
+ const c=calc(o);$('fCalc').innerHTML=`Всього <b>${hm(c.w+c.p)}</b> · робота <b>${hm(c.w)}</b>${c.p?` · пасажиром <b>${hm(c.p)}</b>`:''} · нічні <b>${hm(c.n)}</b> · вечірні <b>${hm(c.e)}</b>${c.r?` · відпочинок <b>${hm(c.r)}</b>`:''}`;
+}
+F.forEach(f=>$('f'+f).addEventListener('input',live));$('fKind').addEventListener('change',()=>{if($('fKind').value==='shunt'&&!$('fRoute').value)$('fRoute').value='Маневрова, ст. Здолбунів'});
+$('fPe').addEventListener('change',()=>{if(!$('fStart').value&&$('fPe').value){$('fStart').value=$('fPe').value;live()}});
+$('fEnd').addEventListener('change',()=>{if(!$('fBs').value&&$('fBe').value===''&&$('fPs').value&&$('fEnd').value){$('fBs').value=$('fEnd').value;live()}});
+$('fStart').addEventListener('change',()=>{if(!$('fEnd').value){const s=pd($('fStart').value);if(s){$('fEnd').value=dts(new Date(+s+12*H));live()}}});
+$('tripF').addEventListener('submit',e=>{
+ e.preventDefault();const o=read(),err=check(o);if(err){$('fErr').textContent=err;return}
+ if(editId){const i=st.trips.findIndex(t=>t.id===editId);st.trips[i]={...st.trips[i],...o,ex:false}}
+ else{st.trips=st.trips.filter(t=>!t.ex);st.trips.push({id:'t'+Date.now().toString(36),...o})}
+ const s=first(o);vy=s.getFullYear();vm=s.getMonth();
+ $('tripDlg').close();render();save();
+});
+$('fCancel').onclick=()=>$('tripDlg').close();
+$('addBtn').onclick=()=>openTrip(null);
+
+// ---- settings ----
+const SF={Rp:'rp',Rm:'rm',Ka:'ka',Kp:'kp',Np:'np',Ep:'ep',Vp:'vp',Cp:'cp',Pp:'pp',Un:'un',D1:'d1',D2:'d2',Sick:'sick',Av:'avans'};
+$('setBtn').onclick=()=>{const S=st.set;for(const k in SF)$('s'+k).value=S[SF[k]]||S[SF[k]]===0&&k!=='Rm'?S[SF[k]]:'';
+ $('sNm').textContent=`${MON[vm].toLowerCase()} ${vy}`;$('sNorm').value=(S.norms||{})[mk(vy,vm)]??'';$('sNorm').placeholder=`авто: ${autoNorm(vy,vm)} (пн–пт × 8)`;$('setDlg').showModal()};
+$('setF').addEventListener('submit',e=>{e.preventDefault();const S=st.set,n=v=>v===''?0:Math.max(0,+v||0);
+ for(const k in SF)S[SF[k]]=n($('s'+k).value);S.norms=S.norms||{};
+ const nv=$('sNorm').value;if(nv==='')delete S.norms[mk(vy,vm)];else S.norms[mk(vy,vm)]=n(nv);
+ $('setDlg').close();render();save()});
+$('sCancel').onclick=()=>$('setDlg').close();
+
+// ---- list actions, undo ----
+let tT=0;
+function toast(msg,fn){$('tMsg').textContent=msg;undo=fn;$('tUndo').hidden=!fn;$('toast').hidden=false;clearTimeout(tT);tT=setTimeout(()=>{$('toast').hidden=true;undo=null},6000)}
+$('tUndo').onclick=()=>{if(undo)undo();$('toast').hidden=true;undo=null};
+document.addEventListener('click',e=>{
+ const ed=e.target.closest('[data-ed]'),del=e.target.closest('[data-del]'),bar=e.target.closest('.trk b');
+ if(ed)openTrip(st.trips.find(t=>t.id===ed.dataset.ed));
+ else if(bar){const t=st.trips.find(x=>x.id===bar.dataset.id);if(t)openTrip(t)}
+ else if(del){const i=st.trips.findIndex(t=>t.id===del.dataset.del);if(i<0)return;const [t]=st.trips.splice(i,1);render();save();
+  toast('Поїздку видалено',()=>{st.trips.splice(i,0,t);render();save()})}
+});
+$('clrEx').onclick=()=>{const old=st.trips;st.trips=st.trips.filter(t=>!t.ex);render();save();toast('Приклади прибрано',()=>{st.trips=old;render();save()})};
+$('prev').onclick=()=>{vm--;if(vm<0){vm=11;vy--}render()};
+$('next').onclick=()=>{vm++;if(vm>11){vm=0;vy++}render()};
+
+// ---- export ----
+function csv(){
+ const head=['Дата','Посада','Вид роботи','Поїзд','Локомотив','Маршрут','Пасажиром туди з','Пасажиром туди до','Початок роботи','Кінець роботи','Відпочинок з','Відпочинок до','Пасажиром додому з','Пасажиром додому до','Пасажиром, год','Робота, год','Нічні, год','Відпочинок, год'];
+ const q=v=>/[;"\n]/.test(v)?`"${v.replace(/"/g,'""')}"`:v,f=ms=>(ms/H).toFixed(2).replace('.',',');
+ const rows=st.trips.filter(inMonth).sort((a,b)=>a.start<b.start?-1:1).map(t=>{const c=calc(t);
+  return [t.start.slice(0,10),t.pos==='p'?'Помічник':'Машиніст',(KIND[t.kind]||KIND.train)[0],t.train,t.loco,t.route,(t.ps||'').replace('T',' '),(t.pe||'').replace('T',' '),t.start.replace('T',' '),t.end.replace('T',' '),(t.rs||'').replace('T',' '),(t.re||'').replace('T',' '),(t.bs||'').replace('T',' '),(t.be||'').replace('T',' '),f(c.p),f(c.w),f(c.n),f(c.r)]});
+ return [head,...rows].map(r=>r.map(x=>q(String(x??''))).join(';')).join('\n');
+}
+$('copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText(csv().replace(/;/g,'\t'));toast('Таблицю скопійовано — вставте в Excel чи Google Таблиці',null)}catch(e){toast('Не вдалося скопіювати',null)}};
+function dl(name,data,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
+$('csvBtn').onclick=()=>{dl(`години-${mk(vy,vm)}.csv`,'\ufeff'+csv(),'text/csv');toast('Файл збережено в «Завантаження»',null)};
+$('bakBtn').onclick=()=>{st.set.lastBak=Date.now();saveLocal();dl(`мої-години-копія-${ds(new Date())}.json`,JSON.stringify(st),'application/json');storeLine();toast('Копію збережено в «Завантаження». Перешліть її собі в Telegram чи Viber.',null)};
+$('resBtn').onclick=()=>$('resFile').click();
+$('resFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
+ try{const v=JSON.parse(await f.text());if(!v||!Array.isArray(v.trips))throw 0;
+  const old=JSON.parse(JSON.stringify(st)),ids=new Set(st.trips.map(t=>t.id));st.trips=st.trips.filter(t=>!t.ex);let n=0;
+  for(const t of v.trips){if(t.ex||ids.has(t.id))continue;st.trips.push(t);n++}
+  if(v.set&&v.set.v)st.set={...v.set,lastBak:st.set.lastBak||v.set.lastBak};migrate(st);render();save();
+  toast(`Відновлено поїздок: ${n}`,()=>{st=old;render();save()})}
+ catch(err){toast('Це не файл копії цієї програми',null)}};
+
+// ---- splash ----
+{const sp=$('splash'),lo=document.querySelector('.scene .loco');let done=false;const hide=()=>{if(done)return;done=true;sp.classList.add('out');setTimeout(()=>sp.remove(),500);setTimeout(()=>lo&&lo.classList.add('go'),250)};sp.onclick=hide;setTimeout(hide,1900)}
+
+// ---- voice (offline) ----
+const vt=$('vText'),mic=$('micBtn');
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let rec=null,listening=false,parsing=false;
+function offMic(msg){mic.classList.add('off');$('micTxt').textContent='Мікрофон недоступний';$('micHint').textContent=msg}
+function setMic(on){listening=on;mic.classList.toggle('on',on);$('micTxt').textContent=on?'Слухаю… натисніть, щоб закінчити':'Натисніть і говоріть'}
+function startRec(){
+ if(!SR){offMic('Цей браузер не розпізнає мову. Надрукуйте текст або натисніть мікрофон на клавіатурі.');return}
+ $('vErr').textContent='';
+ try{rec=new SR()}catch(e){offMic('Мікрофон недоступний. Надрукуйте текст.');return}
+ rec.lang='uk-UA';rec.continuous=true;rec.interimResults=true;
+ rec.onresult=e=>{let part='';for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal){const t=r[0].transcript.trim();if(t)vt.value=(vt.value.trim()?vt.value.trim()+' ':'')+t}else part+=r[0].transcript}$('vPart').textContent=part};
+ rec.onerror=e=>{const c=e.error;
+  if(c==='network')$('vErr').textContent='Без інтернету розпізнавання мови недоступне. Надрукуйте текст або скористайтеся мікрофоном клавіатури.';
+  else if(c==='not-allowed'||c==='service-not-allowed')offMic('Доступ до мікрофона заборонено. Дозвольте його: значок ліворуч від адреси → Дозволи → Мікрофон.');
+  else if(c==='no-speech')$('vErr').textContent='Нічого не почув. Натисніть мікрофон і говоріть.';
+  else if(c==='language-not-supported')offMic('Українська мова для розпізнавання тут недоступна. Надрукуйте текст.');
+  else if(c!=='aborted')$('vErr').textContent='Мікрофон не спрацював. Спробуйте ще раз.'};
+ rec.onend=()=>{setMic(false);$('vPart').textContent='';if(vt.value.trim()&&$('voiceDlg').open&&!parsing)$('voiceF').requestSubmit()};
+ try{rec.start();setMic(true)}catch(e){$('vErr').textContent='Не вдалося увімкнути мікрофон.'}
+}
+function stopRec(){try{rec&&rec.stop()}catch(e){}}
+if(!SR)offMic('Цей браузер не розпізнає мову. Надрукуйте текст або натисніть мікрофон на клавіатурі.');
+$('voiceBtn').onclick=()=>{$('vErr').textContent='';$('vRes').innerHTML='';$('voiceDlg').showModal();if(SR&&!listening)startRec()};
+$('vCancel').onclick=()=>{$('voiceDlg').close();stopRec()};
+mic.onclick=()=>{if(!SR){vt.focus();return}listening?stopRec():startRec()};
+
+// ---- built-in parser for spoken trip descriptions ----
+const NUMW={'нуль':0,'одна':1,'один':1,'одну':1,'два':2,'дві':2,'три':3,'чотири':4,"п'ять":5,'шість':6,'сім':7,'вісім':8,"дев'ять":9,'десять':10,'одинадцять':11,'дванадцять':12,'тринадцять':13,'чотирнадцять':14,"п'ятнадцять":15,'шістнадцять':16,'сімнадцять':17,'вісімнадцять':18,"дев'ятнадцять":19,'двадцять':20,'тридцять':30,'сорок':40,"п'ятдесят":50,"п'яти":5,'десяти':10,"п'ятнадцяти":15,'двадцяти':20,'першу':1,'другу':2,'третю':3,'четверту':4,"п'яту":5,'шосту':6,'сьому':7,'восьму':8,"дев'яту":9,'десяту':10,'одинадцяту':11,'дванадцяту':12,'першої':1,'другої':2,'третьої':3,'четвертої':4,"п'ятої":5,'шостої':6,'сьомої':7,'восьмої':8,"дев'ятої":9,'десятої':10,'одинадцятої':11,'дванадцятої':12,'нуля':0,'першій':1,'другій':2,'третій':3,'четвертій':4,"п'ятій":5,'шостій':6,'сьомій':7,'восьмій':8,"дев'ятій":9,'десятій':10,'одинадцятій':11,'дванадцятій':12,'тринадцятій':13,'чотирнадцятій':14,"п'ятнадцятій":15,'шістнадцятій':16,'сімнадцятій':17,'вісімнадцятій':18,"дев'ятнадцятій":19,'двадцятій':20,'тринадцяту':13,'чотирнадцяту':14,"п'ятнадцяту":15,'шістнадцяту':16,'сімнадцяту':17,'вісімнадцяту':18,"дев'ятнадцяту":19,'двадцяту':20};
+const STN=[['здолбун','Здолбунів'],['рівн','Рівне'],['ковел','Ковель'],['шепетів','Шепетівка'],['дубн','Дубно'],['острог','Острог'],['козятин','Козятин'],['сарн','Сарни'],['луцьк','Луцьк'],['кремен','Кременець'],['радивил','Радивилів'],['мізоч','Мізоч'],['клеван','Клевань'],['олик','Олика'],['ківерц','Ківерці'],['славут','Славута'],['нетішин','Нетішин'],['озерян','Озеряни'],['костопол','Костопіль'],['березн','Березне'],['львів','Львів'],['броди','Броди'],['бродів','Броди'],['красне','Красне'],['тернопол','Тернопіль'],['хмельниц','Хмельницький'],['гощ','Гоща'],['кваси','Квасилів'],['квасил','Квасилів']];
+const MONTHS=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'];
+function wordsToNum(s){
+ const w=s.split(' '),out=[];
+ for(let i=0;i<w.length;i++){
+  const v=NUMW[w[i]];
+  if(v===undefined){out.push(w[i]);continue}
+  const n=NUMW[w[i+1]];
+  if(v>=20&&v%10===0&&n!==undefined&&n>0&&n<10){out.push(String(v+n));i++}else out.push(String(v));
+ }
+ return out.join(' ');
+}
+function parseTalk(raw){
+ let s=' '+raw.toLowerCase().replace(/[’ʼ`]/g,"'").replace(/(\d)\s*год(?:ин[аи]?)?\.?/g,'$1 год').replace(/[,;!?«»"]/g,' , ').replace(/\s+/g,' ')+' ';
+ s=wordsToNum(s);
+ const o={pos:'',kind:'train',train:'',loco:'',route:'',ps:'',pe:'',start:'',end:'',rs:'',re:'',bs:'',be:'',diet:true};
+ if(/помічник/.test(s))o.pos='p';else if(/(^|\s)машиніст/.test(s))o.pos='m';
+ if(/маневр/.test(s))o.kind='shunt';else if(/(^|\s)прост[оі]|резерв/.test(s))o.kind='idle';
+ // locomotive
+ let m=s.match(/(2\s?те\s?116|те\s?116|2\s?м\s?62|м\s?62|чме\s?-?\s?3|тем\s?-?\s?2|тем\s?-?\s?18|тге|вл\s?\d{2,3}\S?|чс\s?\d{1,2})\s*[-–]?\s*(?:номер\s*)?(\d{3,4})/);
+ if(m){o.loco=m[1].replace(/[\s-]/g,'').toUpperCase()+'-'+m[2];s=s.replace(m[0],' тепловоз ')}
+ else{m=s.match(/(?:тепловоз\S*|локомотив\S*)\s*(?:номер\s*)?(\d{3,4})/);if(m){o.loco=m[1];s=s.replace(m[0],' тепловоз ')}}
+ // train number
+ m=s.match(/поїзд\S*\s*(?:номер\s*|№\s*)?(\d{1,5})/);if(m){o.train=m[1];s=s.replace(m[0],' поїзд ')}
+ // stations
+ const found=[];
+ for(const word of s.split(/\s+/)){for(const [k,v] of STN){if(word.startsWith(k)&&found[found.length-1]!==v){found.push(v);break}}}
+ if(o.kind==='shunt')o.route='Маневрова, ст. '+(found[0]||'Здолбунів');
+ else if(found.length)o.route=found.join(' – ');
+ // date
+ const now=new Date();let base=new Date(now.getFullYear(),now.getMonth(),now.getDate()),explicit=false;
+ m=s.match(/(\d{1,2})\s(січня|лютого|березня|квітня|травня|червня|липня|серпня|вересня|жовтня|листопада|грудня)/);
+ if(m){base=new Date(now.getFullYear(),MONTHS.indexOf(m[2]),+m[1]);if(base>now)base.setFullYear(base.getFullYear()-1);explicit=true;s=s.replace(m[0],' ')}
+ else if(/позавчора/.test(s)){base.setDate(base.getDate()-2);explicit=true}
+ else if(/вчора/.test(s)){base.setDate(base.getDate()-1);explicit=true}
+ else if(/сьогодні/.test(s))explicit=true;
+ else{const WDN=[['неділ',0],['понеділ',1],['вівтор',2],['серед',3],['четвер',4],["п'ятниц",5],['субот',6]];
+  for(const [k,d] of WDN){if(new RegExp('(^|\\s)(в|у)\\s'+k).test(s)){let back=(base.getDay()-d+7)%7;base.setDate(base.getDate()-back);explicit=true;break}}}
+ // times
+ const TR=/пів на (\d{1,2})|без (\d{1,2}) (\d{1,2})|(\d{1,2}) ?[:.] ?(\d{2})(?!\d)|(\d{1,2}) (?:год )?(\d{2})(?!\d)(?: хв\S*)?|(^|\s)(?:о|об|в|у|до|з|із|зі|на|після|від|по) (\d{1,2})(?! ?[:.]?\d)(?: год)?/g;
+ const times=[];let r,prevEnd=0;
+ while((r=TR.exec(s))){
+  let h,mi;
+  if(r[1]){h=+r[1]-1;mi=30}else if(r[2]){h=+r[3]-1;mi=60-+r[2]}else if(r[4]){h=+r[4];mi=+r[5]}else if(r[6]){h=+r[6];mi=+r[7]}else{h=+r[9];mi=0}
+  if(h<0)h+=24;
+  if(h>24||mi>59)continue;
+  const after=s.slice(TR.lastIndex,TR.lastIndex+12);
+  if(/^\s(вечора|дня)/.test(after)&&h<12)h+=12;
+  if(/^\sночі/.test(after)&&h>=9&&h<12)h+=12;
+  if(h===24)h=0;
+  times.push({h,mi,ctx:s.slice(prevEnd,r[9]!==undefined?r.index+r[0].search(/\d/):r.index),idx:r.index});prevEnd=TR.lastIndex;
+ }
+ // was there travel as a passenger before work?
+ let passBefore=false;
+ {const re=/пасаж/g;let q;while((q=re.exec(s))){const pre=s.slice(Math.max(0,q.index-22),q.index);if(!/додому|назад|зворот/.test(pre)){const iw=s.search(/працюв|почав|приступ|прийня|кін|закінч|здав|здач/);passBefore=iw<0||q.index<iw;break}}}
+ let phase=0,restOpen=false,prev=null,firstDone=false;const missing=[];
+ const ORDER=passBefore?['ps','pe','start','end','bs','be']:['start','end','bs','be'];
+ for(const t of times){
+  const c=t.ctx,K=re=>re.test(c);let slot='';
+  if(K(/відпоч|перерв|спав/)){slot=o.rs?'re':'rs';restOpen=!o.rs}
+  else if(restOpen&&K(/(^|\s)(до|по)\s*$/)){slot='re';restOpen=false}
+  else if(K(/додому|назад|зворот/)||(phase===2&&K(/пасаж|відправ|виїха|сів/))){slot=o.bs?'be':'bs';phase=2}
+  else if(phase===2&&K(/прибу|приїха|вдома|доїха/))slot='be';
+  else if(K(/явк/))slot=passBefore&&!K(/робот/)?'ps':'start';
+  else if(phase===0&&o.ps&&!o.pe&&K(/прибу|приїха|доїха/))slot='pe';
+  else if(phase===0&&passBefore&&K(/пасаж|виїха|відправ/))slot=o.ps?'pe':'ps';
+  else if(K(/почат|почав|приступ|прийня|заступ/))slot='start';
+  else if(K(/кін|закінч|здав|здач|звільн|відпуст/)||K(/працюв\S*(\s\S+)?\s(до|по)\s*$/)||((o.start||o.pe)&&!o.end&&K(/(^|\s)(до|по)\s*$/)))slot='end';
+  if(!slot||o[slot])slot=ORDER.find(k=>!o[k])||'';
+  if(!slot)continue;
+  if(slot==='rs'||slot==='re')restOpen=slot==='rs';
+  // date-time, keeping chronological order
+  let d=new Date(base.getFullYear(),base.getMonth(),base.getDate(),t.h,t.mi);
+  if(!firstDone){if(!explicit&&d>now)d.setDate(d.getDate()-1);firstDone=true}
+  else while(prev&&d<prev)d.setDate(d.getDate()+1);
+  prev=d;o[slot]=dts(d);
+  if(slot==='start'||slot==='rs'||slot==='re')phase=Math.max(phase,1);
+  if(slot==='end')phase=2;
+ }
+ if(o.ps&&o.pe&&!o.start)o.start=o.pe;
+ if(o.end&&o.bs&&o.bs<o.end)o.bs=o.end;
+ if(!o.start)missing.push('початок роботи');
+ if(!o.end)missing.push('кінець роботи');
+ if(o.rs&&!o.re)missing.push('кінець відпочинку');
+ if(o.bs&&!o.be)missing.push('прибуття додому');
+ return {trip:o,missing,found:times.length};
+}
+$('voiceF').addEventListener('submit',e=>{
+ e.preventDefault();if(parsing)return;parsing=true;
+ try{
+  $('vErr').textContent='';$('vRes').innerHTML='';
+  if(listening)stopRec();
+  const text=vt.value.trim();if(!text){$('vErr').textContent='Спочатку розкажіть про поїздку.';return}
+  const r=parseTalk(text);
+  if(!r.found){$('vErr').textContent='Не почув жодного часу. Скажіть, наприклад: «явка 18:40, кінець роботи 9:15».';return}
+  const last=st.trips.filter(x=>!x.ex).sort((a,b)=>a.start<b.start?1:-1)[0];
+  if(!r.trip.pos)r.trip.pos=last?.pos||'p';
+  if(!r.trip.loco&&last?.loco&&r.trip.kind===last.kind)r.trip.loco=last.loco;
+  $('voiceDlg').close();vt.value='';openTrip(r.trip);
+  $('fErr').textContent=r.missing.length?'Не почув: '+r.missing.join(', ')+'. Допишіть руками.':'Перевірте час і натисніть «Зберегти».';
+ }finally{parsing=false}
+});
+
+render();storeLine();
+
+// ---- install & offline ----
+let insEv=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();insEv=e;$('insBtn').hidden=false});
+$('insBtn').onclick=()=>{if(!insEv)return;insEv.prompt();insEv.userChoice.then(()=>{insEv=null;$('insBtn').hidden=true})};
+addEventListener('appinstalled',()=>{$('insBtn').hidden=true;toast('Встановлено. Відкривайте з іконки на робочому столі.',null)});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
 </script>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#13a84e,#06642f 60%,#033d1c);color:#f2fbf5;font:18px/1.45 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
-img{width:128px;border-radius:22%;box-shadow:0 8px 24px rgba(0,0,0,.35)}h1{font-size:28px;margin:18px 0 4px}p{margin:0 0 6px;opacity:.85}
-button,.open{display:block;width:100%;max-width:320px;margin:14px auto 0;font:700 18px system-ui;border:0;border-radius:12px;padding:16px;cursor:pointer;text-decoration:none;box-sizing:border-box}
-button{background:#ffc400;color:#10241a}.open{background:transparent;color:#f2fbf5;border:2px solid rgba(242,251,245,.6)}
-ol{text-align:left;max-width:320px;margin:16px auto 0;padding-left:22px}[hidden]{display:none!important}</style></head>
-<body><main>
-<img src="icon-192.png" alt="">
-<h1>Мої години</h1>
-<p>Облік годин · ТЧ-6 Здолбунів</p>
-<button id="inst" hidden>Встановити застосунок</button>
-<div id="how"><ol><li>Натисніть <b>⋮</b> угорі справа в Chrome.</li><li>Виберіть <b>«Встановити застосунок»</b> (або «Додати на головний екран», потім <b>«Встановити»</b>).</li></ol></div>
-<p id="done" hidden>Встановлено. Відкривайте із зеленої іконки на робочому столі.</p>
-<a class="open" href="https://claude.ai/artifact/S5zGAcEXR9MB5QohRRzmsh">Відкрити без встановлення</a>
-</main>
-<script>
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
-var ev=null,b=document.getElementById("inst");
-addEventListener("beforeinstallprompt",function(e){e.preventDefault();ev=e;b.hidden=false;document.getElementById("how").hidden=true});
-b.onclick=function(){if(!ev)return;ev.prompt();ev.userChoice.then(function(){ev=null;b.hidden=true})};
-addEventListener("appinstalled",function(){b.hidden=true;document.getElementById("how").hidden=true;document.getElementById("done").hidden=false});
-</script>
-</body></html>
+</body>
+</html>
