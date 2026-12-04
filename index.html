@@ -425,10 +425,11 @@ const KIND={train:['Поїзна','train'],shunt:['Маневрова','shunt'],
 function migrate(v){
  if(!v.set||v.set.v!==2){const n={...(v.set&&v.set.norms||{})};if(n['2026-12']===168)delete n['2026-12'];v.set={...DEF,norms:{...DEF.norms,...n}}}
  if(!v.set.nf){if(v.set.norms&&v.set.norms['2026-11']===167)delete v.set.norms['2026-11'];v.set.nf=1}
+ v.trips=v.trips.filter(t=>!t.ex);
  for(const t of v.trips){if(!t.kind)t.kind='train';if(t.diet===undefined)t.diet=true}
  return v;
 }
-let st={trips:ex.slice(),set:{...DEF,norms:{...DEF.norms}}};
+let st={trips:[],set:{...DEF,norms:{...DEF.norms}}};
 const now=new Date();let vy=now.getFullYear(),vm=now.getMonth();
 let editId=null,undo=null;
 
